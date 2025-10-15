@@ -1,0 +1,66 @@
+# =============================
+# 🔹 ENTORNOS VIRTUALES
+# =============================
+venv/
+venv311/
+.env
+.env.*
+
+# =============================
+# 🔹 ARCHIVOS GENERADOS AUTOMÁTICAMENTE
+# =============================
+/outputs/*
+!outputs/.gitkeep  # Mantener la carpeta vacía si la necesitas
+
+# =============================
+# 🔹 DEPENDENCIAS Y CACHÉS
+# =============================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+*.tmp
+*.bak
+*.swp
+*.DS_Store
+Thumbs.db
+
+# =============================
+# 🔹 ARCHIVOS DE ENTORNO / CONFIGURACIÓN LOCAL
+# =============================
+*.sqlite3
+*.db
+*.pid
+*.sock
+
+# =============================
+#  CONFIGURACIONES DE EDITORES / IDEs
+# =============================
+.vscode/
+.idea/
+*.code-workspace
+
+# =============================
+# LIBRERÍAS Y BUILD TEMPORALES
+# =============================
+build/
+dist/
+*.egg-info/
+.eggs/
+.cache/
+.pytest_cache/
+coverage/
+htmlcov/
+
+# =============================
+#  ARCHIVOS DE SALIDA
+# =============================
+*.html
+*.jsx
+*.css
+*.json
+
+# Excepto plantillas base
+!templates/
+!static/
